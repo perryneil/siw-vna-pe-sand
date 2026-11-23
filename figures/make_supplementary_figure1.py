@@ -3,8 +3,8 @@
 Supplementary figure S1 - baseline-corrected Raman spectrum of the PE fraction.
 
 The spectrum is baseline-corrected by asymmetric least squares (same settings
-as characterisation/raman_band_analysis.py), normalised to its strongest band,
-and every peak with a prominence of at least six times the noise is labelled.
+as characterisation/raman_band_analysis.py), normalized to its strongest band,
+and every peak with a prominence of at least six times the noise is labeled.
 The 1418 cm-1 band of the orthorhombic crystalline phase is starred. Dotted
 lines mark where polypropylene (PP), polystyrene (PS) and calcite (CaCO3)
 bands would appear.
@@ -68,7 +68,7 @@ def main():
     ax.set_ylim(-0.04, 1.25)
     ax.set_yticks([0, 0.5, 1.0])
     ax.set_xlabel("Raman shift (cm$^{-1}$)")
-    ax.set_ylabel("Normalised intensity")
+    ax.set_ylabel("Normalized intensity")
     ax.spines[["top", "right"]].set_visible(False)
 
     fig.savefig(out_path("Supplementary_figure_1.png"), dpi=300, bbox_inches="tight")
