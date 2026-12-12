@@ -58,7 +58,9 @@ def main():
 
     b.plot(f[m] / 1e9, ph[m], color="#1a1a1a", lw=0.9, **marker)
     b.axvline(f[k] / 1e9, color=RED, ls="--", lw=0.9)
-    b.text(5.538, -30, "≈180° reversal", color=RED, fontsize=7.5, va="center")
+    # reversal across the null: phase one sample above minus one sample below
+    rev = abs(ph[k + 1] - ph[k - 1])
+    b.text(5.538, -30, f"≈{rev:.0f}° reversal", color=RED, fontsize=7.5, va="center")
     b.set_ylabel("S21 phase (deg)")
     b.set_ylim(-100, 100)
     b.set_yticks([-90, -45, 0, 45, 90])
